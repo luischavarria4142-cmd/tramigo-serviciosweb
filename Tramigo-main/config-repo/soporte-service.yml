@@ -1,0 +1,4 @@
+tramigo:
+  notificaciones:
+    habilitado: true
+    base-url: http://notificaciones-service

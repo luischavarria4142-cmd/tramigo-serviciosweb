@@ -1,0 +1,7 @@
+tramigo:
+  validacion:
+    habilitada: true
+  usuarios:
+    base-url: http://usuarios-service
+  tramites:
+    base-url: http://tramites-service

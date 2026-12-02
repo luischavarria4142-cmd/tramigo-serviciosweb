@@ -1,0 +1,3 @@
+tramigo:
+  api:
+    base-url: ${TRAMIGO_API_URL:http://localhost:8090}

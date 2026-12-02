@@ -1,0 +1,32 @@
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_URL:http://localhost:8761/eureka/}
+    register-with-eureka: true
+    fetch-registry: true
+
+tramigo:
+  jwt:
+    secret: ${JWT_SECRET:TramigoSuperSecretKeyForJwtSigning2026MustBeAtLeast32BytesLong!}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+  internal:
+    key: ${INTERNAL_SERVICE_KEY:tramigo-internal-secret-2026}
+  resilience:
+    cb:
+      failure-rate-threshold: 50
+      sliding-window-size: 10
+      minimum-number-of-calls: 5
+      wait-duration-seconds: 15
+      permitted-calls-half-open: 3
+    retry:
+      max-attempts: 3
+      wait-duration-ms: 400
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,circuitbreakers,retries
+  endpoint:
+    health:
+      show-details: always

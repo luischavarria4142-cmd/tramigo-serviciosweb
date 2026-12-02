@@ -1,0 +1,4 @@
+tramigo:
+  usuarios:
+    validar: true
+    base-url: http://usuarios-service
